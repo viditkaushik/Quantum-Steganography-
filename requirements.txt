@@ -1,0 +1,8 @@
+matplotlib>=3.5.0
+numpy>=1.21.0
+streamlit>=1.0.0
+imageio>=2.9.0
+Pillow>=8.0.0
+qiskit>=0.39.0
+qiskit-aer>=0.11.0
+scipy>=1.7.0
